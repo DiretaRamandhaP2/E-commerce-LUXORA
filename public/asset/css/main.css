@@ -1,0 +1,163 @@
+@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+    /* MAIN COLOR */
+    --color-first-primary: #1C1C1C;
+    --color-second-primary: #F5F5F5;
+    --color-third-primary: #FFD700;
+    --color-fourth-primary: #FF033E;
+
+    /* COLOR */
+    --color-white: #ffff;
+
+    /*  FONT FAMALY */
+    --font-Eg-Garamond: "EB Garamond", serif;
+    --font-Roboto: "Roboto", sans-serif;
+}
+
+
+
+
+* {
+    padding: 0;
+    margin: 0;
+}
+
+header {
+    /* width: 100%; */
+    /* height: 100px; */
+    background-color: var(--color-first-primary);
+    padding: 20px 200px;
+}
+
+header .top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header .top .brand {
+    color: var(--color-third-primary);
+    font-family: var(--font-Eg-Garamond);
+    font-weight: 500;
+    font-size: 1.7rem;
+}
+
+header .top .search {
+    width: 800px;
+}
+
+header .top .search input {
+    height: 40px;
+    width: 100%;
+    padding-left: 20px;
+}
+
+header .top .button button.btn-signin {
+    border: var(--color-white) solid 2px;
+    background: none;
+    padding: 10px 20px;
+    border-radius: 10px;
+    margin-right: 10px;
+}
+
+header .top .button button.btn-signin a {
+    text-decoration: none;
+    color: var(--color-white);
+    font-family: var(--font-Roboto);
+    font-weight: bold;
+}
+
+header .top .button button.btn-login {
+    background-color: var(--color-third-primary);
+    padding: 10px 20px;
+    border-radius: 10px;
+}
+
+header .top .button button.btn-login a {
+    text-decoration: none;
+    color: var(--color-white);
+    font-family: var(--font-Roboto);
+    font-weight: bold;
+}
+
+header .menu {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    margin-top: 20px;
+}
+
+header .menu .menu-list {}
+
+header .menu .menu-list a {
+    color: var(--color-white);
+    margin-right: 20px;
+    font-size: 1rem;
+    text-decoration: none;
+    font-family: var(--font-Roboto);
+}
+
+main {
+    /* padding: 0px 200px; */
+}
+
+main .hero-banner img {
+    position: absolute;
+    height: 850px;
+    width: 100%;
+    object-fit: cover;
+    object-position: top;
+}
+
+main .shadow {
+    position: absolute;
+    background-color: #1C1C1C;
+    height: 850px;
+    width: 100%;
+    opacity: 0.8;
+}
+
+main .text {
+    position: absolute;
+    height: 850px;
+    /* width: 100%; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-left: 200px;
+}
+
+main .text .headline {
+    color: var(--color-white);
+    font-size: 3.9rem;
+    font-weight: bolder;
+    font-family: var(--font-Roboto);
+}
+
+main .text .subtext {
+    color: var(--color-white);
+    font-size: 2rem;
+    font-weight: 500;
+}
+
+main .text button.btn-hero-banner {
+    background-color: var(--color-third-primary);
+    padding: 15px 25px;
+    border-radius: 10px;
+    width: 300px;
+    margin-top: 40px;
+}
+
+main .text button.btn-hero-banner a {
+    text-decoration: none;
+    font-size: 1.2rem;
+    color: var(--color-white);
+    font-family: var(--font-Roboto);
+    font-weight: bold;
+}
+
+main .populer-product{
+    padding-top: 850px;
+    height: 200px;
+}
