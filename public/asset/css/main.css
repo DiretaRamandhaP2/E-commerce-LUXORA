@@ -1,7 +1,7 @@
 @import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
 
 :root {
-    /* MAIN COLOR */
+    /* MAIN.main COLOR */
     --color-first-primary: #1C1C1C;
     --color-second-primary: #F5F5F5;
     --color-third-primary: #FFD700;
@@ -23,6 +23,11 @@
     margin: 0;
 }
 
+/* |||||||||||||||||||||||||||||||| */
+/*             HEADER               */
+/* |||||||||||||||||||||||||||||||| */
+
+/* HEADER TOP */
 header {
     /* width: 100%; */
     /* height: 100px; */
@@ -81,6 +86,8 @@ header .top .button button.btn-login a {
     font-weight: bold;
 }
 
+
+/* HEADER MENU */
 header .menu {
     display: flex;
     justify-content: center;
@@ -98,11 +105,16 @@ header .menu .menu-list a {
     font-family: var(--font-Roboto);
 }
 
-main {
+/* |||||||||||||||||||||||||||||||| */
+/*             MAIN               */
+/* |||||||||||||||||||||||||||||||| */
+
+main.main {
     /* padding: 0px 200px; */
 }
 
-main .hero-banner img {
+/* MAIN HERO BANNER */
+main.main .hero-banner img {
     position: absolute;
     height: 850px;
     width: 100%;
@@ -110,7 +122,7 @@ main .hero-banner img {
     object-position: top;
 }
 
-main .shadow {
+main.main .shadow {
     position: absolute;
     background-color: #1C1C1C;
     height: 850px;
@@ -118,7 +130,7 @@ main .shadow {
     opacity: 0.8;
 }
 
-main .text {
+main.main .text {
     position: absolute;
     height: 850px;
     /* width: 100%; */
@@ -128,20 +140,20 @@ main .text {
     padding-left: 200px;
 }
 
-main .text .headline {
+main.main .text .headline {
     color: var(--color-white);
     font-size: 3.9rem;
     font-weight: bolder;
     font-family: var(--font-Roboto);
 }
 
-main .text .subtext {
+main.main .text .subtext {
     color: var(--color-white);
     font-size: 2rem;
     font-weight: 500;
 }
 
-main .text button.btn-hero-banner {
+main.main .text button.btn-hero-banner {
     background-color: var(--color-third-primary);
     padding: 15px 25px;
     border-radius: 10px;
@@ -149,7 +161,7 @@ main .text button.btn-hero-banner {
     margin-top: 40px;
 }
 
-main .text button.btn-hero-banner a {
+main.main .text button.btn-hero-banner a {
     text-decoration: none;
     font-size: 1.2rem;
     color: var(--color-white);
@@ -157,7 +169,127 @@ main .text button.btn-hero-banner a {
     font-weight: bold;
 }
 
-main .populer-product{
+/* MAIN CARD POPULER PRODUCT */
+
+main.main .populer-product {
+    padding: 20px 200px;
     padding-top: 850px;
+    padding-bottom: 300px;
     height: 200px;
 }
+
+main.main .populer-product .slide {
+    display: flex;
+    flex-direction: row;
+    gap: 2rem;
+    justify-content: center;
+    /* atur sesuai kebutuhan */
+}
+
+main.main .populer-product h1.title {
+    margin: 40px 0 20px 0;
+    font-family: var(--font-Roboto);
+
+}
+
+main.main .populer-product .card {
+    /* border: grey solid 1px; */
+    border-radius: 0 10px 0 0;
+    box-shadow: 2px 2px 12px gray;
+    width: 260px;
+    height: 380px;
+    /* padding: 0 20px 20px 20px; */
+}
+
+main.main .populer-product .card .img-card {
+    /* border-bottom: solid grey 1px; */
+}
+
+main.main .populer-product .card .img-card img {
+    /* box-shadow: 2px 4px 8px gray; */
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    object-position: top;
+}
+
+main.main .populer-product .card .product-text {
+    padding: 0px 20px;
+}
+
+main.main .populer-product .card .product-text h1.name-product {
+    font-size: 1rem;
+    border-bottom: black solid 1px;
+    height: 100px;
+}
+
+main.main .populer-product .card .product-text p.price {
+    font-size: 1.55rem;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+main.main .populer-product .card .product-text div.rating {
+    display: flex;
+    align-items: center;
+    /* margin-top: 60px; */
+
+}
+
+main.main .populer-product .card .product-text div.rating .star img {
+    width: 20px;
+    height: 20px;
+
+}
+
+main.main .populer-product .card .product-text div.rating h4 {
+    font-size: 12px;
+}
+
+main.main .populer-product .card .product-text div.rating h4.sell {
+    color: grey;
+}
+
+main.main .populer-product .card .product-text .button-basket-and-detail {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+
+main.main .populer-product .card .product-text .button-basket-and-detail button {
+    width: 100px;
+    height: 30px;
+    border: solid grey 0.5px;
+    border-radius: 5px;
+    /* background:none; */
+}
+main.main .populer-product .card .product-text .button-basket-and-detail button a i{
+    font-size: 1rem;
+    /* font-weight: bolder; */
+}
+main.main .populer-product .card .product-text .button-basket-and-detail button.btn-basket a i{
+    color: var(--color-first-primary);
+}
+main.main .populer-product .card .product-text .button-basket-and-detail button.btn-detail a i{
+    color: var(--color-first-primary);
+}
+
+main.main .populer-product .card .product-text .button-basket-and-detail button.btn-basket {
+    background: var(--color-third-primary);
+}
+
+/* MAIN PROMO BANNER */
+main.main .promo-banner {
+    margin-left: 200px;
+    margin-right: 200px;
+}
+
+main.main .promo-banner img {
+    width: 100%;
+    min-height: 100px;
+    max-height: 200px;
+    object-fit: cover;
+    object-position: center;
+}
+
+main.main .recommendation-product {}
